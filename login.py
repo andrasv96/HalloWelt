@@ -1,2 +1,2 @@
 name = input("Wie heisst du?")
-print(f"Hallo {name}")
+print(f"Moin {name}")
